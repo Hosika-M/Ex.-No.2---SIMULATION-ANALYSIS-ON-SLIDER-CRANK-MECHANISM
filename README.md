@@ -29,8 +29,11 @@
 
 ## Output
 
-<img width="982" height="362" alt="Screenshot 2026-12-01 193840" src="https://github.com/user-attachments/assets/749954eb-b803-49f1-8f34-e621fa676db9" />
+
 <img width="972" height="672" alt="Screenshot 2026-12-01 193826" src="https://github.com/user-attachments/assets/70fb2a82-0fe6-4105-9e7a-0ec4a421d98d" />
+
+<img width="982" height="362" alt="Screenshot 2026-12-01 193840" src="https://github.com/user-attachments/assets/364db4ee-94bb-4e0e-9a20-73a546720dd1" />
+
 
 
 
